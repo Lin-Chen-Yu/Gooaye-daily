@@ -1,0 +1,65 @@
+<h2>股癌 2026-12-02 貼文講解</h2>
+<p>過去 26 小時共 6 則：CrowdStrike 在 AWS re:Invent 發表的 AI agent 資安功能（2 則）、NVIDIA 在 GTC DC 發表的兩項合作（太空運算、與 Cerebras 合作推論），以及 Berkshire Hathaway 宣布巴菲特辭世（2 則）。今天沒有業配。</p>
+<p><i>附註：12-01 那批資料因為 Fetch 拖到 19:16 才完成而沒寄出；那次抓到的 #6594–6596 都在今天的視窗內，下面一併講解。</i></p>
+
+<h3>#6594、#6595　2026-12-01 16:04</h3>
+<blockquote>
+<p>後來看這些資安軟體都覺得眼花撩亂了，直接看客戶使用數字做為指標... 少看發布、多看訂單</p>
+<p>而且很多 &quot;資安漏洞&quot;，其實跟你有什麼高科技防護沒什麼關係，反而可能是被土炮幹破，例如內部人亂點 email 釣魚</p>
+<p>所以技術重點不是保證滲透不發生，是在出事情之後快速一刀切不讓他變成大災難（或是說未來被勒索幫你談公定價格按成果計價ㄏ？）</p>
+<p>---</p>
+<p>- Cloud Risk Agent 結合實際執行狀態、身分與權限，判斷漏洞能否被利用、影響多大，以及先修什麼</p>
+<p>- 將雲端錯誤設定追溯到 Terraform 原始配置，避免只在控制台修好，下次部署又把錯誤帶回來</p>
+<p>- 容器、雲端 API、端點與身分活動整合調查。由 AI 協助，但回應動作仍須人員批准</p>
+<p>- 沿用既有 Falcon sensor，加購 Guardian 後可查看 EC2、EKS 上自建 agent 的部署與行為</p>
+<p>- 針對 Amazon Bedrock AgentCore，偵測關閉護欄、改寫 system prompt、提高權限、接入不可信工具或惡意 MCP server 等行為</p>
+<p><a href="https://www.crowdstrike.com/en-us/blog/crowdstrike-connects-build-to-runtime-aws-reinvent/">https://www.crowdstrike.com/en-us/blog/crowdstrike-connects-build-to-runtime-aws-reinvent/</a></p>
+</blockquote>
+<p><img src="media/6595.jpg" style="max-width:100%;height:auto;"></p>
+<p>#6595 是 CrowdStrike 的示意圖：Falcon Guardian 擋在「AI Agent」和「Sensitive Data」之間，左邊連到 Customers、上方連到 Tools；下方列出兩層監控，AI Interaction（prompts、responses、tool calls）和 Workload（processes、files、network）。</p>
+<p><b>講解</b>：這是 CrowdStrike 在 AWS re:Invent 發表的雲端與 AI agent 資安更新，條列內容是對原始部落格文的摘要。重點有兩個。第一是「build to runtime」，就是把執行中發現的問題往回追到程式碼和部署設定（例如 Terraform），從源頭修掉，免得下次部署又把錯誤帶回來。第二是保護企業自建的 AI agent：監控 agent 有沒有被改 system prompt、被關掉護欄、被提高權限，或接上惡意的 MCP server（讓 agent 呼叫外部工具的協定）。Guardian 是在既有 Falcon sensor 上加購的模組，對 CrowdStrike 來說是「多賣一個模組給舊客戶」的營收邏輯。</p>
+<p>股癌自己的觀點是：資安產品發表很多、看得眼花，不如看實際客戶用量和訂單。很多入侵其實是員工點到釣魚信這類低技術手法，所以資安的價值在於出事後能快速隔離、控制損害，而不是保證永遠不被打穿。最後那句「勒索按成果計價」是他的玩笑話。注意新聞稿只講功能，沒有客戶數或營收數字，「少看發布、多看訂單」正是在提醒這點。</p>
+
+<h3>#6596　2026-12-01 19:09</h3>
+<blockquote>
+<p><a href="https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex">https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex</a></p>
+</blockquote>
+<p><b>講解</b>：NVIDIA 在 GTC Washington D.C. 發表 Space Computing 平台，核心是和 SpaceX 共同設計的 <b>Kyber Galaxy</b>。它把 Vera Rubin NVL72（72 顆 Rubin GPU、36 顆 Vera CPU，用 NVLink 連成一個系統）改造成能上太空的版本：抗輻射、能從單粒子翻轉（宇宙射線打亂記憶體位元）中復原、無線纜，體積約為地面版的三分之一。供電靠太陽能；太空沒有空氣可以對流，所以散熱用液冷迴路加上可展開的散熱板，把熱輻射到太空。軟體和地面一樣用 CUDA。SpaceX 會把它整合進衛星，部署在低軌道。概念就是「軌道資料中心」，賣點是太陽能不受電網限制，衛星資料也能直接在軌道上處理。</p>
+<p>要保留的地方：新聞稿明寫產品是「when-and-if-available」，<b>沒有發射時程、價格、客戶或效能數據</b>，參考架構也還是「將會建立」。Musk 說要等 Starship 完全重複使用後才能規模化發射，所以這件事還在很早期，比較像長期題材，近期不會反映在營收。</p>
+
+<h3>#6597　2026-12-01 19:58</h3>
+<blockquote>
+<p><a href="https://nvidianews.nvidia.com/news/cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference">https://nvidianews.nvidia.com/news/cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference</a></p>
+</blockquote>
+<p><b>講解</b>：NVIDIA 和原本被視為競爭對手的 Cerebras 宣布多年期合作，做「分離式推論」（disaggregated inference）。大型語言模型回答問題分兩個階段：<b>prefill</b> 一次讀完整段提示，吃算力；<b>decode</b> 一個 token 一個 token 生成，吃記憶體頻寬和延遲。這次的分工是 prefill 交給 NVIDIA GB300 NVL72，decode 交給 Cerebras CS-3 晶圓級晶片（整片晶圓做成一顆，片上記憶體大、生成速度快），兩邊之間用 RDMA over RoCE 傳 KV cache（prefill 算出來的中間結果），再由 NVIDIA 的 Dynamo 軟體協調。AI agent 會反覆呼叫模型、需要長輸出，對生成速度特別敏感，所以這樣拆工有道理。</p>
+<p>時程：2026 年先在 Cerebras Cloud 提供，客戶機房部署已經開始；2027 年擴到 Vera Rubin NVL72 和 Cerebras CS-4、CS-5。<b>新聞稿沒有揭露投資或金額</b>。產業媒體報導 Cerebras 股價大漲（PC Guide 寫近 25%），但這個數字我沒有用其他來源核對。解讀上，NVIDIA 等於承認在 decode 這段，專用架構有優勢，選擇把對手納進自己的 Dynamo 生態系，而不是正面競爭。</p>
+
+<h3>#6598、#6599　2026-12-02 07:15–07:16</h3>
+<blockquote>
+<p>Berkshire Hathaway Inc. announced that Warren E. Buffett, its Chairman Emeritus, passed away peacefully today at the age of 96</p>
+<p><a href="https://www.berkshirehathaway.com/dec0126.pdf">https://www.berkshirehathaway.com/dec0126.pdf</a></p>
+</blockquote>
+<p><img src="media/6599.jpg" style="max-width:100%;height:auto;"></p>
+<p>#6599 是 Berkshire 新聞稿截圖，日期 2026-12-01：巴菲特以 96 歲安詳辭世。董事長 Howard Buffett（巴菲特之子）致詞，引述他父親 2026 年 9 月卸任董事長時說的「公司在非常好的人手中」；文中附 CEO Greg Abel 的悼詞，家族與公司將在下一次股東會紀念他。</p>
+<p><b>講解</b>：消息已經由 Berkshire 官方新聞稿（Business Wire）證實，CNBC、CTV 等媒體也都報導了。巴菲特生前已完成交棒：Greg Abel 2026 年初接任 CEO，Howard Buffett 擔任董事長，巴菲特本人轉為榮譽董事長。所以對公司營運來說，這不是突發的接班危機，市場早有預期。後續值得留意的是他持有的 Berkshire 股權怎麼處理（他早就宣布大部分將捐給慈善），以及 Abel 時代會不會改變資本配置，例如回購、股利、現金部位的運用。這些目前都還沒有新公告，以上只是觀察方向。股癌這兩則只轉貼新聞稿，沒有評論。</p>
+
+<h3>貼文清單</h3>
+<ul>
+<li>#6594　12-01 16:04　CrowdStrike re:Invent 發表＋股癌評論</li>
+<li>#6595　12-01 16:04　Falcon Guardian 示意圖</li>
+<li>#6596　12-01 19:09　NVIDIA × SpaceX 太空運算平台</li>
+<li>#6597　12-01 19:58　Cerebras × NVIDIA 分離式推論</li>
+<li>#6598　12-02 07:15　Berkshire 宣布巴菲特辭世</li>
+<li>#6599　12-02 07:16　Berkshire 新聞稿截圖</li>
+</ul>
+
+<h3>來源</h3>
+<ul>
+<li><a href="https://www.crowdstrike.com/en-us/blog/crowdstrike-connects-build-to-runtime-aws-reinvent/">CrowdStrike blog: build to runtime（原連結，未直接讀取，以搜尋結果與貼文摘要為準）</a></li>
+<li><a href="https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex">NVIDIA Newsroom: Vera Rubin NVL72 Space Computing Platform</a></li>
+<li><a href="https://nvidianews.nvidia.com/news/cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference">NVIDIA Newsroom: Cerebras and NVIDIA Collaborate</a></li>
+<li><a href="https://www.pcguide.com/pro/news-pro/nvidia-partners-with-ai-chip-rival-cerebras-to-accelerate-agentic-inference-with-stock-climbing-near-25/">PC Guide: Cerebras 股價反應</a></li>
+<li><a href="https://www.businesswire.com/news/home/20261201817704/en/Berkshire-Hathaway-Announces-the-Passing-of-Warren-E.-Buffett-its-Chairman-Emeritus">Business Wire: Berkshire 新聞稿</a></li>
+<li><a href="https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html">CNBC: Warren Buffett dies at 96</a></li>
+<li><a href="https://www.ibtimes.co.uk/warren-buffett-dies-berkshire-hathaway-legacy-1836143">IBTimes: 交棒 Abel 11 個月後辭世</a></li>
+</ul>
