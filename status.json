@@ -1,36 +1,12 @@
 {
   "status": "OK",
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "hours": 26,
-  "count": 6,
-  "dir": "out/2026-12-02",
-  "generated_at_taipei": "2026-12-02 13:55:22",
-  "generated_at_utc": "2026-12-02 05:55:22",
+  "count": 4,
+  "dir": "out/2026-12-03",
+  "generated_at_taipei": "2026-12-03 01:54:41",
+  "generated_at_utc": "2026-12-02 17:54:41",
   "posts": [
-    {
-      "id": 6594,
-      "tpe": "2026-12-01 16:04 台北",
-      "has_text": true,
-      "media": ""
-    },
-    {
-      "id": 6595,
-      "tpe": "2026-12-01 16:04 台北",
-      "has_text": false,
-      "media": "圖片: media/6595.jpg"
-    },
-    {
-      "id": 6596,
-      "tpe": "2026-12-01 19:09 台北",
-      "has_text": true,
-      "media": "其他媒體: MessageMediaWebPage"
-    },
-    {
-      "id": 6597,
-      "tpe": "2026-12-01 19:58 台北",
-      "has_text": true,
-      "media": "其他媒體: MessageMediaWebPage"
-    },
     {
       "id": 6598,
       "tpe": "2026-12-02 07:15 台北",
@@ -42,6 +18,18 @@
       "tpe": "2026-12-02 07:16 台北",
       "has_text": false,
       "media": "圖片: media/6599.jpg"
+    },
+    {
+      "id": 6600,
+      "tpe": "2026-12-02 15:23 台北",
+      "has_text": true,
+      "media": ""
+    },
+    {
+      "id": 6601,
+      "tpe": "2026-12-02 15:23 台北",
+      "has_text": false,
+      "media": "圖片: media/6601.jpg"
     }
   ],
   "error": null
