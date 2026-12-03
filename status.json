@@ -4,8 +4,8 @@
   "hours": 26,
   "count": 4,
   "dir": "out/2026-12-03",
-  "generated_at_taipei": "2026-12-03 01:54:41",
-  "generated_at_utc": "2026-12-02 17:54:41",
+  "generated_at_taipei": "2026-12-03 09:00:46",
+  "generated_at_utc": "2026-12-03 01:00:46",
   "posts": [
     {
       "id": 6598,
@@ -17,7 +17,7 @@
       "id": 6599,
       "tpe": "2026-12-02 07:16 台北",
       "has_text": false,
-      "media": "圖片: media/6599.jpg"
+      "media": "圖片: media/6599 (1).jpg"
     },
     {
       "id": 6600,
@@ -29,7 +29,7 @@
       "id": 6601,
       "tpe": "2026-12-02 15:23 台北",
       "has_text": false,
-      "media": "圖片: media/6601.jpg"
+      "media": "圖片: media/6601 (1).jpg"
     }
   ],
   "error": null
