@@ -4,8 +4,8 @@
   "hours": 26,
   "count": 2,
   "dir": "out/2026-12-04",
-  "generated_at_taipei": "2026-12-04 05:52:28",
-  "generated_at_utc": "2026-12-03 21:52:28",
+  "generated_at_taipei": "2026-12-04 09:01:16",
+  "generated_at_utc": "2026-12-04 01:01:16",
   "posts": [
     {
       "id": 6602,
@@ -17,7 +17,7 @@
       "id": 6603,
       "tpe": "2026-12-03 09:51 台北",
       "has_text": false,
-      "media": "圖片: media/6603.jpg"
+      "media": "圖片: media/6603 (1).jpg"
     }
   ],
   "error": null

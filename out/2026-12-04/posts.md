@@ -36,4 +36,4 @@ https://t.me/Gooaye/6603
 
 _（無文字）_
 
-> 圖片: media/6603.jpg
+> 圖片: media/6603 (1).jpg
