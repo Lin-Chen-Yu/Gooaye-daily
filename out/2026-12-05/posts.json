@@ -1,0 +1,31 @@
+[
+  {
+    "id": 6604,
+    "utc": "2026-12-04 10:12 UTC",
+    "tpe": "2026-12-04 18:12 台北",
+    "text": "誰家程式壞掉送幸福",
+    "media": "",
+    "links": [],
+    "url": "https://t.me/Gooaye/6604"
+  },
+  {
+    "id": 6605,
+    "utc": "2026-12-04 10:12 UTC",
+    "tpe": "2026-12-04 18:12 台北",
+    "text": "",
+    "media": "圖片: media/6605.jpg",
+    "links": [],
+    "url": "https://t.me/Gooaye/6605"
+  },
+  {
+    "id": 6606,
+    "utc": "2026-12-04 10:16 UTC",
+    "tpe": "2026-12-04 18:16 台北",
+    "text": "https://aws.amazon.com/tw/about-aws/whats-new/2025/12/aws-ai-factories/",
+    "media": "其他媒體: MessageMediaWebPage",
+    "links": [
+      "https://aws.amazon.com/tw/about-aws/whats-new/2025/12/aws-ai-factories"
+    ],
+    "url": "https://t.me/Gooaye/6606"
+  }
+]
