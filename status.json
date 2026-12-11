@@ -1,23 +1,47 @@
 {
   "status": "OK",
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "hours": 26,
-  "count": 2,
-  "dir": "out/2026-12-10",
-  "generated_at_taipei": "2026-12-10 09:00:47",
-  "generated_at_utc": "2026-12-10 01:00:47",
+  "count": 6,
+  "dir": "out/2026-12-11",
+  "generated_at_taipei": "2026-12-11 09:00:49",
+  "generated_at_utc": "2026-12-11 01:00:49",
   "posts": [
     {
-      "id": 6616,
-      "tpe": "2026-12-09 15:55 台北",
+      "id": 6618,
+      "tpe": "2026-12-10 13:54 台北",
+      "has_text": true,
+      "media": "其他媒體: MessageMediaWebPage"
+    },
+    {
+      "id": 6619,
+      "tpe": "2026-12-10 14:15 台北",
       "has_text": true,
       "media": ""
     },
     {
-      "id": 6617,
-      "tpe": "2026-12-09 15:55 台北",
+      "id": 6620,
+      "tpe": "2026-12-10 14:15 台北",
       "has_text": false,
-      "media": "圖片: media/6617.jpg"
+      "media": "圖片: media/6620.jpg"
+    },
+    {
+      "id": 6621,
+      "tpe": "2026-12-11 08:51 台北",
+      "has_text": true,
+      "media": "圖片: media/6621.jpg"
+    },
+    {
+      "id": 6622,
+      "tpe": "2026-12-11 08:58 台北",
+      "has_text": true,
+      "media": ""
+    },
+    {
+      "id": 6623,
+      "tpe": "2026-12-11 08:58 台北",
+      "has_text": false,
+      "media": "圖片: media/6623.jpg"
     }
   ],
   "error": null
