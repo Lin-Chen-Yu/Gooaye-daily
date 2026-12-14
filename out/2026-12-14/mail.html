@@ -1,0 +1,30 @@
+<h2>股癌 2026-12-14 貼文講解</h2>
+<p>過去 26 小時頻道只有 1 則新貼文，是一張無文字的圖表：OpenRouter 平台上開放權重模型的 token 用量占比已到 78%，但付費金額仍有約七成流向封閉模型。下面附原圖、資料來源查證與解讀。</p>
+
+<h3>#6626　2026-12-13 15:30</h3>
+<blockquote><p>（無文字，僅圖片）</p><p><a href="https://t.me/Gooaye/6626">https://t.me/Gooaye/6626</a></p></blockquote>
+<p><img src="media/6626.jpg" style="max-width:100%;height:auto;"></p>
+<p>圖為 Boring Biz 製作的折線圖「Open-Weight Models Reach 78% of Token Volume」，副標「Weekly OpenRouter Token Share · Closed-Weight Still 71% of Spend」。黑線（開放權重）從 2025/5/19 低點 20.5% 一路升到 2026/11/23 的 78.1%；紅線（封閉權重）從 79.5% 降到 21.9%，兩線約在 2026 年初到春季之間交叉。</p>
+
+<p><b>講解</b></p>
+<p><b>資料從哪來：</b>圖的數據來自 OpenRouter 自己發布的〈State of AI 2026〉報告（資料截至 2026/11/30），Boring Biz 是重新繪圖的第三方。報告數字與圖一致：開放權重模型的週 token 占比從 2025/12/1 那週約 31%，升到 11/9 那週 73%、11/23 那週 78%。OpenRouter 是一個「模型路由」平台，開發者用同一個 API 可以叫用數百個模型，所以它的流量能看出開發者在不同模型間怎麼選。</p>
+<p><b>為什麼「用量」與「花費」差這麼多：</b>開放權重模型（DeepSeek、Kimi、GLM、Qwen 等，權重公開、任何推論業者都能架）因為多家供應商競價，每百萬 token 單價極低；封閉模型（Claude、GPT、Gemini）只有原廠能賣，定價高。所以 token 量被便宜模型吃掉，但錢仍集中在封閉模型：報告說封閉模型仍拿走將近四分之三的付費金額（圖上寫 71%）。開放權重的花費占比在 2026 年 3 月前只有約 10%，Kimi K3 推出後 7 月升到 29%。報告也指出平台整體每百萬付費 token 的混合單價一年內從 0.88 美元降到 0.14 美元（降 84%，部分來自快取）。</p>
+<p><b>誰在推動：</b>主因是 AI agent 流量爆發。報告估計 2026 年 11 月 agent 類請求占 token 消耗 79%（一年前 19%），每次請求平均約 8.6 萬 token，是人類對話的 24 倍。agent 會大量重複讀程式碼、跑工具，最在意的是單價，因此大量落到便宜的開放模型。開放權重中，中國實驗室的模型占 83% 的 token（最後八週 87%），前十大開放權重實驗室有七家在中國；DeepSeek 單家就占開放權重 token 的 46%、花費的 31%。封閉模型這邊，花費第一名是 Claude Opus 5.5（11 月占全平台花費 14%）。</p>
+<p><b>需要保留的地方：</b>
+</p><ul>
+<li>這只是 OpenRouter 一個平台，而且報告是平台自己寫的。大企業多半直接跟 OpenAI、Anthropic、Google 或雲端（Azure、Bedrock、Vertex）簽約，這些流量不在裡面；OpenRouter 的客群偏價格敏感的開發者與 agent 業者，開放模型占比天然偏高。標題「78%」不能直接解讀成「全市場 78% 的 AI 用量是開放模型」。</li>
+<li>報告自己也說 token 量不是衡量「有用程度」的精準指標，agent 的 token 灌水很嚴重。</li>
+<li>agent／人類的分類是依 API key 的行為推估；部分花費數字只計付費流量，不含免費模型與自帶金鑰（BYOK）。</li>
+<li>2026 年 11 月 Stripe 收購了 OpenRouter（據 Crypto Briefing 報導），屬於背景資訊。</li>
+</ul>
+<p><b>投資上的意涵：</b>這張圖講的是 AI 推論正在「商品化」：大量、低價值的 token 流向開放模型，高價值任務仍付錢給前沿封閉模型。對算力需求端（GPU、推論晶片、雲端）來說，總 token 量一年成長約 25 倍才是重點，不管誰的模型都要算力；對模型廠來說，封閉模型要靠「最強」維持定價權，否則會被便宜的開放模型侵蝕。貼文本身沒有文字，以上是根據圖與原始報告的解讀，不代表股癌本人的觀點。</p>
+
+<h3>貼文清單</h3>
+<ul><li>#6626　2026-12-13 15:30　圖表：OpenRouter 開放 vs 封閉權重模型 token 占比（已講解）</li></ul>
+
+<h3>來源</h3>
+<ul>
+<li><a href="https://openrouter.ai/state-of-ai/2026">OpenRouter — State of AI, 2026</a></li>
+<li><a href="https://cryptobriefing.com/openrouter-open-weight-models-token-share-2026/">Crypto Briefing — OpenRouter data shows open-weight models grabbed 78% of its token traffic in 2026</a></li>
+<li><a href="https://thenewstack.io/open-weight-anthropic-spend/">The New Stack — open-weight / Anthropic spend</a></li>
+</ul>
