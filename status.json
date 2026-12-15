@@ -1,17 +1,29 @@
 {
   "status": "OK",
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "hours": 26,
-  "count": 1,
-  "dir": "out/2026-12-14",
-  "generated_at_taipei": "2026-12-14 09:00:53",
-  "generated_at_utc": "2026-12-14 01:00:53",
+  "count": 3,
+  "dir": "out/2026-12-15",
+  "generated_at_taipei": "2026-12-15 09:00:59",
+  "generated_at_utc": "2026-12-15 01:00:59",
   "posts": [
     {
-      "id": 6626,
-      "tpe": "2026-12-13 15:30 台北",
+      "id": 6627,
+      "tpe": "2026-12-14 14:44 台北",
+      "has_text": true,
+      "media": ""
+    },
+    {
+      "id": 6628,
+      "tpe": "2026-12-14 14:44 台北",
       "has_text": false,
-      "media": "圖片: media/6626.jpg"
+      "media": "圖片: media/6628.jpg"
+    },
+    {
+      "id": 6629,
+      "tpe": "2026-12-14 14:45 台北",
+      "has_text": false,
+      "media": "圖片: media/6629.jpg"
     }
   ],
   "error": null
