@@ -1,0 +1,39 @@
+<h2>股癌 2026-12-15 貼文講解</h2>
+<p>過去 26 小時共 3 則，都在 12/14 下午 14:44–14:45 發出，沒有業配。前兩則談白宮新的資安備忘錄 NSPM-19，第三則是 a16z 的 AI token 用量與 GPU 租價圖表。</p>
+
+<h3>#6627、#6628　2026-12-14 14:44</h3>
+<blockquote>
+<p>白宮備忘錄</p>
+<p>聯邦機關限期盤點系統、評估漏洞，最晚一年內移除並替換過時系統</p>
+<p>對那些 patch 不了、又不能隨便停的設備，也要提出汰換或零信任防護方案</p>
+<p><a href="https://www.whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19/">https://www.whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19/</a></p>
+</blockquote>
+<p>#6628（無文字，圖片）：</p>
+<p><img src="media/6628.jpg" style="max-width:100%;height:auto;"></p>
+<p>圖是一張 AI 助理風格的中文摘要表（右下有複製／下載鈕、標註來源 whitehouse），列出時程：15 天內指定高階主管；30 天內建立對外連網 IT、OT 系統清冊；60 天內辨識高衝擊系統；90 天內完成對外系統風險評估、無法即時修補者採替代控制並移除不必要的網路曝露；高衝擊清冊建立後 60 天完成其風險評估；180 天內把漏洞分析擴及非高衝擊系統；最晚 12 個月內依優先順序移除或替換過時、壽命終點的系統（但書：視預算可用性）。</p>
+<p><b>講解</b></p>
+<p>NSPM-19 是川普 12 月 11 日（週五晚間）發布的國安總統備忘錄。根據 Federal News Network 報導，背景是近期多個聯邦機關遭駭，且攻擊者被認為用 AI 工具加快、放大攻擊規模，所以備忘錄的主軸是「趕在 AI 讓攻擊變便宜之前，先把曝露面收掉」。重點包括：90 天內評估對外連網的 IT 與 OT（營運技術，例如工控、感測與設備控制系統）並排修補時程、拿掉非必要的網路曝露；建立動態更新的系統清冊；一年內汰換過時系統；鼓勵機關用 AI 做防禦。對主要為民間持有的關鍵基礎設施，CISA 要在 60 天內啟動宣導、90 天內提出汰換或以零信任方式保護系統的計畫；聯邦補助計畫也要附帶最低資安要求。</p>
+<p>貼文說的「patch 不了又不能隨便停的設備，要提汰換或零信任方案」，在報導裡對應的是 CISA 針對關鍵基礎設施的計畫；聯邦機關自己那部分，圖表寫的是「替代控制措施＋移除曝露」。白宮原文頁這次抓不到，無法逐字比對，大方向一致。另外 #6628 是 AI 產生的摘要截圖而非備忘錄本身，12 個月那條的「預算可用性」但書很重要。</p>
+<p>限制與批評：備忘錄沒有編列汰換舊系統或關鍵基礎設施的經費；聯邦 IT 人力在裁員後吃緊，時程很趕。前拜登政府助理國家網路主任 Leiserson 評為「方向大致正確，但完全不足」，質疑誰來做、跟日常作業有何差別。投資角度，若真的落實，受惠的是資產盤點／曝險管理（attack surface management）、OT 資安、零信任與 AI 資安廠商，但沒有專款，實際採購節奏要看國會預算，不宜高估短期營收效果。</p>
+
+<h3>#6629　2026-12-14 14:45</h3>
+<blockquote><p>（無文字）</p></blockquote>
+<p><img src="media/6629.jpg" style="max-width:100%;height:auto;"></p>
+<p>a16z 圖表「Token Spend &amp; GPU Prices Continue To Rise」，以 2026/4/10 為 100% 的指數：到 12 月 Token 用量 1,040%、Token 支出 303%、H200 租價 218%、B200 210%、H100 SXM 168%、RTX PRO 6000 WS 147%、A100 SXM4 84%，每 token 價格 29%。資料來源 Ornn Data、OpenRouter（截至 12/8）。</p>
+<p><b>講解</b></p>
+<p>這張圖講的是「傑文斯悖論」：單位 token 價格八個月掉到約三成，但用量暴增到約 10 倍，相乘後總支出仍成長約 3 倍。便宜讓需求放大更多，算力需求跟著上升，所以新世代 GPU（H200、B200）的租金指數翻倍，連 H100 也漲；只有老舊的 A100 跌到 84%，代表市場在往新卡集中，舊卡的經濟價值在折舊。對投資的意涵是：推論成本下降不等於算力需求下降，反而支撐 GPU 雲租賃與上游供應鏈；但也看得出舊世代硬體折舊快，持有大量舊卡的雲業者要小心。</p>
+<p>限制：token 資料來自 OpenRouter，這是模型 API 聚合平台，偏重開發者與開源模型，不等於全市場（OpenAI、Anthropic、Google 直連流量不在裡面）；GPU 價格是 Ornn 的租賃指數，與晶片售價不同。線性圖最後 Tokens 從約 1,200% 回落到 1,040%，短期也有波動。</p>
+
+<h3>貼文清單</h3>
+<ul>
+<li>#6627　12/14 14:44　白宮 NSPM-19 資安備忘錄（文字＋連結）</li>
+<li>#6628　12/14 14:44　NSPM-19 時程摘要表（圖）</li>
+<li>#6629　12/14 14:45　a16z token 用量與 GPU 租價圖（圖）</li>
+</ul>
+<h3>來源</h3>
+<ul>
+<li><a href="https://federalnewsnetwork.com/cybersecurity/2026/12/trump-directs-agencies-to-take-fast-action-on-cyber-gaps-in-response-to-ai-threats/">Federal News Network：Trump directs agencies to take fast action on cyber gaps</a></li>
+<li><a href="https://whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19">White House：NSPM-19（本次抓取失敗，以報導為準）</a></li>
+<li><a href="https://www.cdomagazine.tech/us-federal-news-bureau/white-house-directs-agencies-to-inventory-and-assess-internet-facing-systems">CDO Magazine：White House directs agencies to inventory internet-facing systems</a></li>
+<li><a href="https://dealroom.co/news/x-2109182757889048697-a16z-chart-gpu-rental-prices-hold-firm-while-token-prices-fall-a-jevons">Dealroom：a16z chart, GPU rental prices hold firm while token prices fall</a></li>
+</ul>
