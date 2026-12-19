@@ -1,0 +1,43 @@
+<h2>股癌 2026-12-19 貼文講解</h2>
+<p>過去 26 小時共 3 則，實質內容是一件事：JPMorgan 把後量子加密（PQC）目標拉到 2027/7/1，帶動銀行業提前時程。貼文大方向與 Reuters 相符，但有三點要修正：7/1 只是「部分領域」完成；NSA 指引的對象不是銀行；官方同時表示沒有立即且廣泛的威脅。</p>
+<h3>#6639、#6640　2026-12-18 14:45 台北</h3>
+<blockquote><p>銀行業本來 PQC 排程 2030 後，現在 pull in 快三年</p>
+<p>- JPM 拚明年 7/1 前導入 PQC，原因是 AI 加速了對現行加密的威脅</p>
+<p>- 導火線是 12 月 NSA 緊急警告，要求加速汰換保護網銀、通訊與軟體更新的老舊加密</p>
+<p>- 銀行換加密工程浩大，vendor 有很多環節都得處理</p>
+<p>- bofa 分析師本週提到 NSA 警告讓整個銀行業調整 PQC 時間表</p>
+<p>- 要注意的是 PQC 遷移會吃掉其他產品服務 capacity</p>
+<p><a href="https://www.reuters.com/world/dimon-told-bank-ceos-jpmorgan-is-targeting-july-post-quantum-encryption-2026-12-18/">https://www.reuters.com/world/dimon-told-bank-ceos-jpmorgan-is-targeting-july-post-quantum-encryption-2026-12-18/</a></p></blockquote>
+<p>（#6640 無文字，僅附圖）</p>
+<p><img src="media/6640.jpg" style="max-width:100%;height:auto;"></p>
+<p>圖為該篇報導的摘要欄，三點：BofA 分析師說銀行原本的後量子時程大多訂在 2030 年或更晚；Dimon 是在私下談話中告訴其他 CEO（消息人士）；準備工作同時涉及內部系統與供應商服務。</p>
+<p><b>講解</b></p>
+<p><b>PQC 是什麼。</b>網銀連線、軟體更新簽章多靠 RSA、橢圓曲線這類公鑰加密，安全性建立在「某些數學題傳統電腦算不動」。夠大的量子電腦理論上能破解，PQC 就是換成量子電腦也難解的新數學，在一般電腦上就能跑，不需要買量子電腦。美國 NIST 已在 2024 年 8 月定案 ML-KEM（交換金鑰）與 ML-DSA、SLH-DSA（數位簽章）。現在就得換的理由是「先收集、後解密」：對手可以先存下今天的加密流量，等有能力再解開。</p>
+<p><b>為何突然提前。</b>12/2 NSA 要求國家安全系統的擁有者、營運者與供應商立即加速轉換，並稱前沿 AI 公司私下通報了影響部分現行加密的發現。新變數是 AI 可能加快密碼分析的數學進展，不必等量子電腦成熟。受影響的是哪種演算法，官方沒有公布。</p>
+<p><b>與原始來源的出入</b></p>
+<ul>
+<li><b>7/1 不是全面完成。</b>Reuters 引述兩名匿名人士，說 Dimon 在與銀行 CEO 的私下會議談到此目標，但 JPM 不預期屆時全部做完，只是部分領域先採用。報導中沒有 JPM 對這個日期的具名證實。</li>
+<li><b>NSA 指引的直接對象是國安系統及其供應商，不是銀行。</b>「保護網銀、通訊與軟體更新」是 Reuters 描述銀行面臨的壓力。對銀行較直接的是金融監管：據 Banking News AI 整理，紐約州金融服務署（NYDFS）12/3 發函業者、德國 BaFin 要求 2027/6/30 前提出經管理層核准的路線圖、加拿大 OSFI 12/11 要求立即加速。</li>
+<li><b>「緊急」不等於已被破解。</b>NSA、CISA 與白宮網路主任辦公室的聯合聲明說，這些進展並未構成立即且廣泛的威脅。美國聯邦的期限也沒變：高價值系統的金鑰交換 2030 年底、簽章 2031 年底。</li>
+<li><b>「快三年」是粗估。</b>2030 年對 2027 年中約差 2.5 年以上，而且是拿 JPM 的部分完成目標，去比同業原本的整體時程。</li>
+</ul>
+<p><b>capacity 這句出自 JPM 財務長。</b>Barnum 12/9 在高盛金融會議說，轉換很辛苦，會有一段時間吃掉原本用於開發新產品的產能。這裡指的是銀行自己的工程與開發人力，不是晶片或供應商產能。但他也說目前推估產能足夠、公鑰加密仍極難破解、沒理由認為做不進既有費用指引，真正的風險是有人轉換落後。同場他給的 2027 年費用展望約 1,160–1,170 億美元，高於市場原先的 1,140 億；增加的部分他主要歸因於消費金融等新投資機會，不宜直接算成 PQC 成本。</p>
+<p><b>難在哪裡。</b>加密散在伺服器、客戶裝置、員工筆電，軟硬體都有。順序是先盤點哪裡用了什麼加密，再等供應商支援，然後測試上線；最難換的是壽命長的根憑證與硬體安全模組（HSM，專門保管金鑰的設備）。據同一整理，歐洲銀行管理局（EBA）調查中 73% 的銀行沒有供應商 PQC 路線圖的書面資料，只有 8% 已有執行中的路線圖，所以供應商很可能才是瓶頸。</p>
+<p><b>投資角度。</b>較直接的受惠環節，推論上是加密盤點工具、憑證與金鑰管理、HSM、網路與資安設備更新，以及系統整合。不過 12/18 市場先反應在量子電腦股：據 Crypto Briefing，Quantinuum 收漲約 16%、Rigetti 約 13%。PQC 是在傳統電腦上換演算法，並不等於量子電腦訂單，兩者的營收關聯很間接。後續可看其他大銀行是否公開跟進日期、供應商何時交付，以及費用指引是否上修。（以上為資訊整理，非投資建議。）</p>
+<h3>#6638　2026-12-18 07:47 台北</h3>
+<blockquote><p>（無文字）</p></blockquote>
+<p><img src="media/6638.jpg" style="max-width:100%;height:auto;"></p>
+<p>圖中一名灰鬍男子戴瓜皮帽、穿中式背心，在紅牆古裝場景裡張開雙手，上方匾額由右至左寫「吵架王」。</p>
+<p><b>講解</b>：看起來是合成的迷因圖，沒有數據或產業資訊。貼文與圖上都沒寫人名或出處，所以不猜測是誰、在影射哪件事。</p>
+<h3>貼文清單</h3>
+<ul><li>#6638　12-18 07:47　迷因圖，無文字</li><li>#6639　12-18 14:45　銀行業 PQC 時程提前（Reuters）</li><li>#6640　12-18 14:45　上則報導的摘要截圖</li></ul>
+<p>本次沒有集數推播或業配。</p>
+<h3>來源</h3>
+<ul>
+<li><a href="https://lufkindailynews.com/news_reuters/business/exclusive-dimon-told-bank-ceos-jpmorgan-is-targeting-july-for-post-quantum-encryption/article_057cef3f-b6c5-5c9b-84b9-5f1111493389.html">Reuters 獨家（Lufkin Daily News 轉載全文；未直接讀 Reuters 原頁）</a></li>
+<li><a href="https://www.jpmorganchase.com/content/dam/jpmc/jpmorgan-chase-and-co/investor-relations/documents/events/2026/jpmorganchase-to-present-at-the-goldman-sachs-us-financial-services-conference/jpm-at-gs-fin-serv-conf-2026-transcript.pdf">JPMorgan 高盛會議逐字稿</a></li>
+<li><a href="https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html">The Hacker News：NSA 指引</a></li>
+<li><a href="https://postquantumstatus.com/nsa-post-quantum-warning">Post-Quantum Status：NSA 警告說了什麼（二手整理）</a></li>
+<li><a href="https://www.bankingnewsai.com/post-quantum-banking">Banking News AI：銀行業與監管動態（二手整理）</a></li>
+<li><a href="https://cryptobriefing.com/quantinuum-stock-jumps-jpmorgan-post-quantum">Crypto Briefing：量子股反應</a></li>
+</ul>
