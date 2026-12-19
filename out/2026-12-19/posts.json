@@ -1,0 +1,31 @@
+[
+  {
+    "id": 6638,
+    "utc": "2026-12-17 23:47 UTC",
+    "tpe": "2026-12-18 07:47 台北",
+    "text": "",
+    "media": "圖片: media/6638.jpg",
+    "links": [],
+    "url": "https://t.me/Gooaye/6638"
+  },
+  {
+    "id": 6639,
+    "utc": "2026-12-18 06:45 UTC",
+    "tpe": "2026-12-18 14:45 台北",
+    "text": "銀行業本來 PQC 排程 2030 後，現在 pull in 快三年\n\n- JPM 拚明年 7/1 前導入 PQC，原因是 AI 加速了對現行加密的威脅\n- 導火線是 12 月 NSA 緊急警告，要求加速汰換保護網銀、通訊與軟體更新的老舊加密\n- 銀行換加密工程浩大，vendor 有很多環節都得處理\n- bofa 分析師本週提到 NSA 警告讓整個銀行業調整 PQC 時間表\n- 要注意的是 PQC 遷移會吃掉其他產品服務 capacity\n\nhttps://www.reuters.com/world/dimon-told-bank-ceos-jpmorgan-is-targeting-july-post-quantum-encryption-2026-12-18/",
+    "media": "其他媒體: MessageMediaWebPage",
+    "links": [
+      "https://reuters.com/world/dimon-told-bank-ceos-jpmorgan-is-targeting-july-post-quantum-encryption-2026-12-18"
+    ],
+    "url": "https://t.me/Gooaye/6639"
+  },
+  {
+    "id": 6640,
+    "utc": "2026-12-18 06:45 UTC",
+    "tpe": "2026-12-18 14:45 台北",
+    "text": "",
+    "media": "圖片: media/6640.jpg",
+    "links": [],
+    "url": "https://t.me/Gooaye/6640"
+  }
+]
