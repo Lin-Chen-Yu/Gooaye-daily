@@ -1,0 +1,44 @@
+<h2>股癌 2026-12-22 貼文講解</h2>
+<p>過去 26 小時只抓到 2 則，都是 12/21 08:30 同一則內容：轉貼 Microsoft 執行長 Satya Nadella 在 X 發的資安長文〈The asymmetry of fire and new physics of cyber〉，外加文章截圖。<b>注意：這兩則（#6645、#6646）昨天的 posts.md 也有抓到，可能和昨天的信重複</b>；這次執行仍照流程講解，並補上新查到的來源。</p>
+
+<h3>#6645、#6646　2026-12-21 08:30</h3>
+<blockquote>
+<p>Satya Nadella：The asymmetry of fire and new physics of cyber -X</p>
+<p>接 Jamie Dimon 的球嗆 frontier labs。呼應最近因為 ANT 要限縮研發使用而興起的 de-claude，大哥們都表態了（前一天是 NV 官方帳號出來嘴兩句） </p>
+<p>- 引用 Jamie Dimon 的吐槽，花錢找 frontier AI labs 做資安，就像跟縱火犯買滅火器<br>- Satya 表態理解這種不爽，拋出疑問，隨著 AI 進步，是不是破壞的比建構的多<br>- 資安進入新物理學，攻防天平徹底失衡<br>- 現在對 AI agent 丟一句話，就能放出過去國家級戰力才有的攻擊<br>- 補洞時間從一週壓到幾分鐘，以前企業有一週能測試 critical patch<br>- 引用 Michael Nielsen 的火柴比喻，一根火柴的成本 vs 社會每年花幾千億美元防火<br>- 現在最強的滅火工具本身就是 dual use，既能滅火也能放火<br>- 點名 frontier labs 希望他們多把力氣放在防禦突破<br>- 越多防禦人力被拉去救火，反而沒人做底層重構</p>
+<p>如何扭轉頹勢？<br>1. 給防禦者起跑優勢，AI 開發商要限制高危能力擴散、讓可信防禦者搶先取得先進模型 early access</p>
+<p>2. 砍掉資安稅，不能變成 frontier lab 每發更強模型，全世界的企業就得多付一筆錢，只為了維持跟昨天一樣的安全</p>
+<p>3. 拉高企業防禦基準，用 network isolation 降低暴露面、加速抓 bug 與上 patch 並推動 crypto agility、用 AI 壓縮回應時間同時避免引入新的 insider risk</p>
+<p><a href="https://x.com/satyanadella/status/2134674194805731805">https://x.com/satyanadella/status/2134674194805731805</a></p>
+</blockquote>
+<p><img src="media/6646.jpg" style="max-width:100%;height:auto;"></p>
+<p>#6646 為純圖片：Nadella X 長文（Article）頁面截圖，標題「The asymmetry of fire and new physics of cyber」、標示 4 分鐘閱讀，第一句即引用 Jamie Dimon 把付錢給 frontier AI labs 做資安比作「向縱火犯買滅火器」。</p>
+
+<p><b>講解</b></p>
+<p><b>背景：Dimon 那句話。</b>JPMorgan 執行長 Jamie Dimon 12 月初說，用 frontier 模型來防禦網攻就像「向縱火犯買滅火器」，反映銀行業的不滿：AI 實驗室推出更強的模型讓攻擊門檻下降，銀行再付錢買同一批實驗室的模型來補洞。Irish Times 引 BCG 估計，銀行業資安升級帳單約 250 億美元，已超過 AI 帶來的成本節省。Dimon 今年稍早也多次說 Anthropic 的 Mythos 讓資安風險大增。</p>
+<p><b>Nadella 的論點機制。</b>「火的不對稱」是指放火便宜、防火昂貴：攻擊者只要找到一個洞，防守方卻要守住全部。AI agent 讓找漏洞、寫 exploit 的成本崩跌，於是攻防的「物理定律」變了——過去發現漏洞到被大規模利用之間有緩衝期，企業能花時間測試 patch，現在這個窗口被壓縮。更麻煩的是最強的防禦工具（能自動找漏洞的模型）本身就是 dual use，同一個能力也能拿來攻擊。</p>
+<p><b>三個提案與報導補充。</b>Euronews、Windows Latest 等報導的版本和股癌整理大致吻合，但有幾點細節值得補：(1) 早期存取——讓可信的防禦方先拿到最強模型、同時限制惡意使用；報導指出領先實驗室其實已在這樣做（例如 Anthropic 只把 Mythos Preview 給 Project Glasswing 審核過的夥伴）。(2) 「資安稅」——Nadella 具體主張防禦用途應以<b>算力成本</b>計價、而非高毛利的 token 價格，並讓防禦方能混用不同模型、依任務挑便宜或昂貴的，甚至提議建立匯集各家 frontier 模型、按算力成本收費的資安模型系統，並稱需要產業標準與市場誘因來促成。這點股癌原文沒寫出來，但其實是整篇最有商業意涵的部分：等於要求 OpenAI、Anthropic 等把資安用途的價格壓到接近成本，而 Microsoft 本身是賣雲端算力的一方。(3) 企業基本功——網路隔離、加速 patch、crypto agility（加密演算法壞掉時能快速換掉，與後量子密碼遷移相關）、用 AI 加快應變但避免製造新的內部人風險；他另提「verification by design」，軟體上線前就先驗證。</p>
+<p><b>需要注意的地方。</b></p>
+<ul>
+<li>股癌把這篇和「ANT 限縮研發使用而興起的 de-claude」連在一起，這是<b>他的解讀</b>。查到的報導都沒有說 Nadella 這篇是回應 Anthropic 的新限制；文章主軸是資安與定價，也沒有點名特定實驗室。</li>
+<li>那件事本身屬實：Anthropic 共同創辦人 Sam McCandlish 12/19（週五）晚宣布，將封鎖外部使用部分未來的 Claude 模型做 LLM 預訓練研究，並承認「有些正當研究會被擋到」。隔天 Nvidia 的 NVIDIAAI 帳號貼文「Trying to restrict research confuses us」，附黃仁勳談開源的片段，Musk 回覆「Good point」。所以「NV 官方帳號出來嘴兩句」有根據（Axios 稱是 Nvidia 的 NVIDIAAI 帳號）。</li>
+<li>Michael Nielsen 火柴比喻、「補洞從一週壓到幾分鐘」等細節，查到的二手報導沒有逐字呈現（Windows Latest 稱「一週到幾分鐘」是作者轉述），X 原文沒辦法直接讀到，因此無法逐句核對。</li>
+<li>反對意見：Epic Games 執行長 Tim Sweeney 在 X 批評，擔心這套框架會走向政府管控模型開發、壓抑新創與開源模型，並認為守法的大企業花在防禦上的錢本來就能比攻擊者多，敵對國家也不會守規矩。另外報導提到，這篇文章發出前幾天，才剛有駭客利用 Microsoft 自家軟體漏洞攻擊美國政府機關，Microsoft 本身也不是局外人。</li>
+</ul>
+<p><b>投資角度。</b>如果「防禦用途按成本計價」或「可信防禦者優先存取」變成產業規範，受惠的是有雲端算力、又能整合多家模型的平台（Microsoft、各大雲），frontier 實驗室在資安這塊的定價能力則會受壓；資安公司則可能被推向「整合多模型」的角色。這目前仍只是 Nadella 個人的提案。</p>
+
+<h3>貼文清單</h3>
+<ul>
+<li>#6645　2026-12-21 08:30　Nadella 資安長文重點整理（實質內容）</li>
+<li>#6646　2026-12-21 08:30　上則的文章截圖</li>
+</ul>
+
+<h3>來源</h3>
+<ul>
+<li><a href="https://x.com/satyanadella/status/2134674194805731805">Satya Nadella on X（原文，未能直接讀取）</a></li>
+<li><a href="https://www.euronews.com/2026/12/21/microsofts-nadella-warns-ai-labs-risk-imposing-a-permanent-tax-on-cyber-defence">Euronews：Nadella warns AI labs risk imposing a &#39;permanent tax&#39; on cyber defence</a></li>
+<li><a href="https://www.windowslatest.com/2026/12/21/are-we-breaking-more-things-than-were-building-satya-nadella-urges-ai-labs-to-focus-on-defense-not-finding-exploits/">Windows Latest：Are we breaking more things than we&#39;re building?</a></li>
+<li><a href="https://irishtimes.com/business/2026/12/10/jamie-dimon-on-ai-buying-a-fire-extinguisher-from-the-arsonists">Irish Times：Jamie Dimon on AI — buying a fire extinguisher from the arsonists</a></li>
+<li><a href="https://www.axios.com/2026/12/20/anthropic-claude-research-nvidia-musk-ai">Axios：Anthropic&#39;s Claude AI research restrictions draw fire from Jensen Huang, Elon Musk</a></li>
+<li><a href="https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html">CNBC：Anthropic to block Claude from being used to pretrain new AI models</a></li>
+</ul>
