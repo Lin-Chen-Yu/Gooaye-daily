@@ -1,24 +1,11 @@
 {
   "status": "OK",
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "hours": 26,
-  "count": 2,
-  "dir": "out/2026-12-22",
-  "generated_at_taipei": "2026-12-22 09:00:54",
-  "generated_at_utc": "2026-12-22 01:00:54",
-  "posts": [
-    {
-      "id": 6645,
-      "tpe": "2026-12-21 08:30 台北",
-      "has_text": true,
-      "media": ""
-    },
-    {
-      "id": 6646,
-      "tpe": "2026-12-21 08:30 台北",
-      "has_text": false,
-      "media": "圖片: media/6646.jpg"
-    }
-  ],
+  "count": 0,
+  "dir": "out/2026-12-23",
+  "generated_at_taipei": "2026-12-23 09:01:10",
+  "generated_at_utc": "2026-12-23 01:01:10",
+  "posts": [],
   "error": null
 }
