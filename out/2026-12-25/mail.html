@@ -1,0 +1,32 @@
+<h2>股癌 2026-12-25 貼文講解</h2>
+<p>過去 26 小時共 2 則貼文，都在講同一件事：Figure AI 12/22 發表的「The Loop」，用 400 台人形機器人在真實廚房場景做強化學習。主委藉此談機器人的「長尾問題」，並認為硬體規模就是模型迭代速度，馬斯克在的特斯拉贏面大。</p>
+
+<h3>#6649、#6650　2026-12-24 18:12</h3>
+<blockquote>
+<p>400 台 Figure 03 在水槽與洗碗機前 24 小時跑真實世界 RL，每 5 分鐘上傳中央微調模型，再推回去 fleet</p>
+<p>靠模擬器把大多數標準動作練好，不好搞的是長尾。以 FSD 來說，反光、神奇工地護欄、暴衝三寶都算；洗碗機器人的話應該就是特殊形狀廚具、疊再一起卡住的碗之類的</p>
+<p>長尾事件解決方案是放大量機台出去踩雷，以 Figure 來說就是蓋工廠天天洗碗付出研發成本，而特斯拉強在有特粉無怨無悔地幫他測試產品和累積數據（少數由愛生恨）</p>
+<p>如此一來硬體規模就是模型迭代速度，如果站在特斯拉挑戰者的角度，就是要拼在 optimus 之前順利上市，且陰德值還要夠，變成某種信仰，才能獲得免錢的訓練志工（還付錢買產品）。所以覺得只要馬斯克還在特斯拉，他贏面就很大</p>
+<p><a href="https://www.figure.ai/news/introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale">https://www.figure.ai/news/introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale</a></p>
+</blockquote>
+<p>#6650 無文字，只有一張圖：</p>
+<p><img src="media/6650.jpg" style="max-width:100%;height:auto;"></p>
+<p>Figure 官方文章的封面圖：標題「Introducing The Loop: Real-World Reinforcement Learning at Fleet Scale」，日期 2026/12/22，背景是一整排排水槽工作站前的人形機器人。</p>
+
+<p><b>講解</b></p>
+<p><b>The Loop 是什麼。</b>Figure 官方文章說明：400 台機器人在仿家用的水槽＋洗碗機工作站連續運作，每 5 分鐘把所有經驗（成功與失敗）上傳到同一處，用來微調最大的模型，更新後的策略再以 OTA 推回整個機隊。這和主委的轉述一致。官方也說可以調整「對特定行為的獎勵方式」，並強調規模大到足以用統計分辨真進步和雜訊。</p>
+<p><b>為什麼要在真實世界做 RL。</b>強化學習（RL）是讓模型試錯、依獎勵訊號調整策略。模擬器便宜、可平行，能把標準動作練好，但模擬和真實有落差（sim-to-real gap），而且罕見狀況（長尾）很難事先寫進模擬。主委舉的例子很貼切：自駕的反光、怪異工地護欄、突然衝出的用路人；洗碗則是怪形狀廚具、疊在一起卡住的碗。要遇到這些罕見情況，只能靠大量實機去「踩雷」，所以機隊越大、資料回流越快，模型迭代就越快，這就是「硬體規模＝迭代速度」的邏輯。</p>
+<p><b>需要保留的地方。</b>官方文章沒有公布任何成效數據（成功率、改善幅度），也沒說明獎勵怎麼判定、人類介入多少，只把這稱為「第一步」，並說規模化的可靠學習仍是「開放問題」。TechRadar 的報導標題直接寫機器人「還沒做得很好」，並提到業界普遍仍靠遙控操作（teleoperation）當後援。所以這比較像在展示訓練基礎設施，不是產品已經成熟。</p>
+<p><b>特斯拉的論點。</b>「特斯拉靠車主免費（甚至付費）幫忙測試、累積資料，所以馬斯克在特斯拉就贏面大」是主委的個人推論，不是來源內容。這個邏輯在 FSD 上有車隊規模的事實支撐，但 Optimus 目前還沒有大量消費者端部署，人形機器人能否複製「用戶當訓練志工」的模式還有待觀察；反過來，Figure 自建 400 台機隊等於用錢買資料，代價高但能控制實驗條件。</p>
+
+<p><b>貼文清單</b></p>
+<ul>
+<li>#6649　12-24 18:12　Figure The Loop 與長尾問題評論（實質內容）</li>
+<li>#6650　12-24 18:12　同一篇的封面圖</li>
+</ul>
+<p><b>來源</b></p>
+<ul>
+<li><a href="https://www.figure.ai/news/introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale">Figure：Introducing The Loop</a></li>
+<li><a href="https://www.techradar.com/science/robotics/figure-ai-has-400-robots-loading-dishwashers-and-none-of-them-are-doing-it-well-yet">TechRadar：Figure AI has 400 robots loading dishwashers and none of them are doing it well...yet</a></li>
+<li><a href="https://www.humanoidsdaily.com/news/figure-the-loop-400-robots-real-world-reinforcement-learning">Humanoids Daily</a></li>
+</ul>
